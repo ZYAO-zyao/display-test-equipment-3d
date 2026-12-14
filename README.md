@@ -4,6 +4,8 @@
 
 这套模型收录了 7 台显示器测试设备，包含 13 个 GLB 文件和 3 个 Blender 工程，适合制作评测视频和测试台示意图。
 
+由 6.3 Astra 完成。
+
 点击下图进入三维预览。全套视图可以对比设备大小，选中单台设备后可以旋转、放大，查看镜头和接口。
 
 [![七台设备的模型导览。后排从左到右为 ProMetric、CAS 140CT 和 PS2030，右侧为 LumiTOP 150，前排从左到右为 CA-P427、Asteria 和 Hyperion。](docs/overview.webp)](https://zyao-zyao.github.io/display-test-equipment-3d/)
@@ -41,6 +43,12 @@
 - **LumiTOP 150** 沿用项目中的型号标注。表中链接为 LumiTop 系列资料，未核实该型号的独立规格表。
 
 部分尺寸、孔位和配件外形为估算值。模型适合展示与渲染，不适用于加工、装配校验或光学仿真。
+
+## 使用协议
+
+模型、Blender 工程、渲染图和文档采用 **CC BY 4.0**。可以免费使用、修改和再发布，也可以用于商业项目。对外分享时，请注明项目来源、附上许可链接，并说明是否修改。视频可以把署名放在简介或片尾。
+
+预览网页的自有代码采用 **MIT**，复制或分发时请保留版权和许可声明。设备名称和商标的权利归各自权利人。 [查看完整许可说明](LICENSE.md)
 
 [radiant]: https://raw.githubusercontent.com/ZYAO-zyao/display-test-equipment-3d/main/GLB/Radiant-ProMetric.glb
 [cas]: https://raw.githubusercontent.com/ZYAO-zyao/display-test-equipment-3d/main/GLB/CAS-140CT.glb
